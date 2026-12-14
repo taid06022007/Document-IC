@@ -1,2 +1,2 @@
 # Document-IC
-Tài liệu IC Design 
+Tài liệu mình đọc
